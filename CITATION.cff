@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this diagnostic toolkit in healthcare M&A IT due diligence or technical benchmarks, please cite it as below."
+title: "M365 & Entra ID Healthcare M&A Pre-Close Readiness Diagnostic Kit"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+authors:
+  - name: "Mobtronic LLC"
+    website: "https://mobtronic.org"
+    email: "info@mobtronic.org"
+repository-code: "https://github.com/mobtronic-llc/m365-healthcare-ma-readiness"
+url: "https://mobtronic.org/packages/m365-ad-consolidation-readiness"
+keywords:
+  - healthcare-ma
+  - microsoft-365
+  - entra-id
+  - tenant-migration
+  - dmarc
+  - spf
+  - hipaa-security-rule
+  - due-diligence
+abstract: "Zero-dependency, read-only external DNS, SPF 10-lookup budget, DMARC, and Microsoft Entra ID federation pre-close readiness toolkit for post-acquisition healthcare clinic, DSO, MSO, behavioral health, and ASC IT integration."
